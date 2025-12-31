@@ -1,18 +1,18 @@
 package dev.korvo.common;
 
 
-import org.junit.Assert;
-import org.junit.Test;
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
 
 public class GreetingUtilTest {
 
     @Test
     public void testFormalGreeting() {
-        Assert.assertEquals("Hello", GreetingUtil.formalGreeting());
+        Assertions.assertEquals("Hello", GreetingUtil.formalGreeting());
     }
 
     @Test
     public void testInormalGreeting() {
-        Assert.assertEquals("Hi", GreetingUtil.informalGreeting());
+        Assertions.assertEquals("Hi", GreetingUtil.informalGreeting());
     }
 }
